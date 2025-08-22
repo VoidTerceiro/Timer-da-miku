@@ -1,0 +1,18 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+# SharpDevelop 5.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Meu timer", "Meu timer\Meu timer.csproj", "{BB2DB17B-9E7E-4F41-A72C-4D74B04FBC64}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB2DB17B-9E7E-4F41-A72C-4D74B04FBC64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB2DB17B-9E7E-4F41-A72C-4D74B04FBC64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB2DB17B-9E7E-4F41-A72C-4D74B04FBC64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB2DB17B-9E7E-4F41-A72C-4D74B04FBC64}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

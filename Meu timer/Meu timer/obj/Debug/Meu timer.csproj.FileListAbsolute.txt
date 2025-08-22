@@ -1,0 +1,8 @@
+C:\Users\gusta\Documents\SharpDevelop Projects\Meu timer\Meu timer\obj\Debug\Meu timer.csprojResolveAssemblyReference.cache
+C:\Users\gusta\Documents\SharpDevelop Projects\Meu timer\Meu timer\obj\Debug\Meu_timer.MainForm.resources
+C:\Users\gusta\Documents\SharpDevelop Projects\Meu timer\Meu timer\obj\Debug\Meu timer.csproj.GenerateResource.Cache
+C:\Users\gusta\Documents\SharpDevelop Projects\Meu timer\Meu timer\bin\Debug\Meu timer.exe.config
+C:\Users\gusta\Documents\SharpDevelop Projects\Meu timer\Meu timer\bin\Debug\Meu timer.exe
+C:\Users\gusta\Documents\SharpDevelop Projects\Meu timer\Meu timer\bin\Debug\Meu timer.pdb
+C:\Users\gusta\Documents\SharpDevelop Projects\Meu timer\Meu timer\obj\Debug\Meu timer.exe
+C:\Users\gusta\Documents\SharpDevelop Projects\Meu timer\Meu timer\obj\Debug\Meu timer.pdb
